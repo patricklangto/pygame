@@ -9,7 +9,7 @@ screenheight = 1020
 
 screen = pygame.display.set_mode((screenwidth,screenheight))
 pygame.display.set_caption("Exploring Additional Components")
-bg = pygame.image.load('C:/Users/defin/Downloads/background-meme1.jpg')
+bg = pygame.image.load('background-meme1.jpg')
 bg = pygame.transform.scale(bg, (screenwidth, screenheight))
 
 
@@ -111,4 +111,5 @@ while running:
     fps.tick(60)
 
 pygame.QUIT()
+
 sys.exit()
